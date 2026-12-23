@@ -1,4 +1,4 @@
-
+<img width="1895" height="802" alt="image" src="https://github.com/user-attachments/assets/aa3c7b55-9762-4cf4-90aa-130a662d6d5c" />
 # EEG Sinyallerinden Nöbet Tespiti: 1-D CNN (MATLAB)
 
 Bu proje, Acharya ve arkadaşlarının (2018) önerdiği **13 katmanlı 1-D evrişimli sinir ağının (CNN)** MATLAB'da yeniden uygulanmasıdır. Model, ham EEG sinyallerini öznitelik çıkarmadan **normal**, **preictal** ve **nöbet** olarak üç sınıfa ayırır.
@@ -13,9 +13,16 @@ https://doi.org/10.1016/j.compbiomed.2017.09.017
 
 ## Veri
 
-Bonn Üniversitesi EEG veri seti (Andrzejak vd., 2001): Set B (normal), Set D (preictal), Set E (nöbet). Her kümede 100 sinyal; her sinyal 4097 örnek, 173,61 Hz, ≈23,6 s.
+Bonn Üniversitesi EEG veri seti kullanılmıştır: Set B (normal), Set D (preictal), Set E (nöbet). Her kümede 100 sinyal; her sinyal 4097 örnek, 173,61 Hz, ≈23,6 s.
 
-Veri dosyaları `Bonn/o`, `Bonn/f`, `Bonn/s` klasörlerinde beklenir.
+Veri bu depoya eklenmemiştir. İndirmek için:
+- https://ukbonn.de/epileptologie/arbeitsgruppen/ag-lehnertz-neurophysik/downloads
+- http://hdl.handle.net/10230/42894
+
+`O.zip` (Set B), `F.zip` (Set D) ve `S.zip` (Set E) dosyalarını indirip proje klasöründe sırasıyla `Bonn/o`, `Bonn/f` ve `Bonn/s` klasörlerine çıkarın.
+
+Kaynak: Andrzejak, R. G., Lehnertz, K., Mormann, F., Rieke, C., David, P., & Elger, C. E. (2001). Indications of nonlinear deterministic and finite-dimensional structures in time series of brain electrical activity: Dependence on recording region and brain state. *Physical Review E*, 64, 061907.
+
 
 ## Yöntem
 
