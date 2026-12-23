@@ -1,4 +1,4 @@
-<img width="1895" height="802" alt="image" src="https://github.com/user-attachments/assets/aa3c7b55-9762-4cf4-90aa-130a662d6d5c" />
+
 # EEG Sinyallerinden Nöbet Tespiti: 1-D CNN (MATLAB)
 
 Bu proje, Acharya ve arkadaşlarının (2018) önerdiği **13 katmanlı 1-D evrişimli sinir ağının (CNN)** MATLAB'da yeniden uygulanmasıdır. Model, ham EEG sinyallerini öznitelik çıkarmadan **normal**, **preictal** ve **nöbet** olarak üç sınıfa ayırır.
